@@ -5,7 +5,7 @@ This is the first wiki page.
 * Test 3
 JS code snippet:
 <pre>
-<import C from '../constants'
+import C from '../constants'
 import appReducer from './reducers'
 import { createStore, applyMiddleware } from 'redux'
 
