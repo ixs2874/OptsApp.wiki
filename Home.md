@@ -33,4 +33,4 @@ const consoleMessages = store => next => action => {
 export default (initialState={}) => {
 	//return createStore(appReducer, initialState)
 	return applyMiddleware(consoleMessages) (createStore) (appReducer, initialState)
-}/pre>
+}</pre>
