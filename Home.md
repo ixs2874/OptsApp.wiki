@@ -4,7 +4,8 @@ This is the first wiki page.
 * Test 2
 * Test 3
 JS code snippet:
-<pre><import C from '../constants'
+<pre>
+<import C from '../constants'
 import appReducer from './reducers'
 import { createStore, applyMiddleware } from 'redux'
 
@@ -33,4 +34,5 @@ const consoleMessages = store => next => action => {
 export default (initialState={}) => {
 	//return createStore(appReducer, initialState)
 	return applyMiddleware(consoleMessages) (createStore) (appReducer, initialState)
-}</pre>
+}
+</pre>
